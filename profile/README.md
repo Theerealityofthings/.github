@@ -14,11 +14,7 @@ The pictures are computer renders and drawings, not photos.
 
 ## The idea
 
-I want to connect people with the rest of the world, and make it possible to use technology in a way that promotes health: hands apart, eyes relaxed, fingers moving as little as possible.
-
-Glasses and a split keyboard are the form factor I think of as the most seamless integration of technology, while maintaining the option to separate. Each project should also work by itself, and together they are meant to become one system.
-
-The health part is a goal. Nothing here has been tested for it yet.
+Each project should be useful by itself, and together they are meant to become one system. It's also to connect people with the rest of the world. It's making it so you can use technology in a health promoting way. This form factor for technology is what I think of as the most seamless integration, while maintaining the option to separate.
 
 ```mermaid
 flowchart LR
