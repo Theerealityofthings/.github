@@ -1,6 +1,6 @@
 # Roadmap
 
-What we still want to do, roughly in order. Boxes are ticked only when something is really finished. There are no dates, because most steps depend on how the one before turns out.
+What I still want to do, roughly in order. Boxes are ticked only when something is really finished. There are no dates, because most steps depend on how the one before turns out.
 
 ```mermaid
 flowchart LR
@@ -16,7 +16,7 @@ flowchart LR
 
 ## 1. Troter: finish the first layout
 
-Troter is our program that generates letter layouts. It isn't public yet.
+[Troter](https://github.com/Theerealityofthings/Troter) is my program that generates letter layouts.
 
 - [ ] Finish the search for its first layout, for Tetra and in English
 - [ ] Check it on texts the search never used
@@ -24,7 +24,8 @@ Troter is our program that generates letter layouts. It isn't public yet.
 
 ## 2. Troter: share it
 
-- [ ] Publish the program and a write-up for the AKL (alternative keyboard layouts) community
+- [x] Put the program on GitHub
+- [ ] Finish the write-up and share it with the AKL (alternative keyboard layouts) community
 
 ## 3. Troter: layouts for any keyboard, in any language
 
@@ -32,7 +33,7 @@ Troter is our program that generates letter layouts. It isn't public yet.
 - [ ] Other languages
 - [ ] An app that anyone can run, with settings for your own hands
 
-## 4. Tetra: boards we can order
+## 4. Tetra: boards ready to order
 
 - [ ] Redraw the boards for 19 keys per half with the straight thumb row
 - [ ] Print the plan at full size and check it against a real hand
@@ -45,7 +46,7 @@ Troter is our program that generates letter layouts. It isn't public yet.
 
 - [ ] Power up one half, then both, and measure noise on every key
 - [ ] Measure the delay from key to cable with a scope, press and release
-- [ ] Write our own firmware, including what the layout needs
+- [ ] Write my own firmware, including what the layout needs
 - [ ] Build Tial, the settings app
 - [ ] Make a plugin so games that read analog keys can use Tetra
 - [ ] Shipped setups for gaming and typing, switched with one key

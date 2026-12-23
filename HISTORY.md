@@ -1,6 +1,6 @@
 # History
 
-What we did, in order. All of it happened in December 2026, mostly on paper and in software.
+What I did, in order. All of it happened in December 2026, mostly on paper and in software.
 
 | Date | Tetra, the keyboard | Troter, the layout generator | Simul, the glasses |
 |---|---|---|---|
@@ -13,9 +13,9 @@ What we did, in order. All of it happened in December 2026, mostly on paper and 
 | 21 Dec | | Settled on half-key stagger for both rows | |
 | 22 Dec | Decided any extra computer and battery must fit inside the case. Plans for thigh straps | Movement costs measured from public typing data | Parts, 3D frame, gesture test, full spec |
 
-## Things we changed our minds about
+## Things I changed my mind about
 
-| We thought | Then we found | So now |
+| I thought | Then I found | So now |
 |---|---|---|
 | Column stagger and shared keys could be combined | With a full key width per finger, shared keys end up too far from one of them | Separate boards for each |
 | Each key could shift by itself | That opens gaps that make shared keys harder to reach | Whole rows shift together |
