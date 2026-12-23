@@ -16,7 +16,7 @@ The pictures are computer renders and drawings, not photos.
 
 I want to connect people with the rest of the world, and make it possible to use technology in a way that promotes health: hands apart, eyes relaxed, fingers moving as little as possible.
 
-Glasses and a split keyboard are the form factor I think of as the most seamless integration of technology, while still having the option to separate from it. Each project should also work by itself, and together they are meant to become one system.
+Glasses and a split keyboard are the form factor I think of as the most seamless integration of technology, while maintaining the option to separate. Each project should also work by itself, and together they are meant to become one system.
 
 The health part is a goal. Nothing here has been tested for it yet.
 
