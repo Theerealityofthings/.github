@@ -2,7 +2,7 @@
 
 > *From the only decision, there's an unavoidable direction towards associating a clear reflection, which can be called forward.*
 
-**A work in progress.** This is where we keep the plans for a startup we hope to build. Nothing here is for sale, and none of the hardware has been built yet. What exists today is designs, code, measurements and test results.
+**A work in progress.** This is where we keep the plans for startups I hope to build. Nothing here is for sale, and none of the hardware has been built yet. What exists today is designs, code, measurements and test results.
 
 | [Tetra](https://github.com/Theerealityofthings/Tetra), a keyboard | Troter, a layout generator | [Simul](https://github.com/Theerealityofthings/simul), smart glasses |
 |---|---|---|
