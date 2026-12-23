@@ -9,9 +9,6 @@ flowchart LR
   C --> D["4. Redraw and<br/>order Tetra"]
   D --> E["5. Test the boards,<br/>write the firmware"]
   E --> F["6. Computer and<br/>battery inside"]
-  S1["Simul desk tests"] --> S2["One display"] --> S3["Two displays"] --> S4["First wearable pair"]
-  F --> G["Tetra and Simul<br/>on one cable"]
-  S4 --> G
 ```
 
 ## 1. Troter: finish the first layout
@@ -58,27 +55,9 @@ flowchart LR
 ## 6. Tetra: more than a keyboard
 
 - [ ] A computer module and battery inside the case
-- [ ] One cable to Simul for typing, app windows and power
 - [ ] Thigh-strap mount, tested while walking and sitting
 
-## 7. Simul: one test at a time
-
-- [ ] Round 1 (under $400): webcam hand test, cheap eye camera, a test board with the same chip
-- [ ] Hear back from a display maker about a two-eye test unit (asked on 22 December 2026)
-- [ ] Round 2: one display. Is text sharp and comfortable indoors and in shade?
-- [ ] Measure flicker, and dim by current instead of blinking
-- [ ] Two displays on a stiff bar, without double vision
-- [ ] Hinge and battery tips: 10,000 folds, 1,000 swaps
-- [x] Decide where microphones and speakers go: bone speakers in the battery tips, a voice sensor in a nose pad, two microphones in the bridge
-- [ ] Test the bone speakers behind the ear and in front of it
-- [ ] Find a 5G modem that supports normal and emergency calls
-- [ ] Get an antenna specialist to design the 5G antenna and its shield, and measure how much reaches the head
-- [ ] Red-only light at night
-- [ ] Print a mock-up of the frame and wear it
-- [ ] First wearable pair
-- [ ] Safety reviews: infrared light, radio exposure, batteries, heat
-
-## 8. Maybe a company
+## 7. Maybe a company
 
 - [ ] Find out whether anyone else wants this
 - [ ] Work out what each product really costs to make, and only then set prices
@@ -87,7 +66,6 @@ flowchart LR
 
 ## Saved for later
 
-- **Una**, a small robot that follows you, carries the internet for Simul and is the camera for video calls ([the idea](https://github.com/Theerealityofthings/simul/blob/main/spec.md#una-the-robot))
 - **Tetra Col**, a column-stagger version of Tetra
 - **Geminal**, a second keyboard with six- or eight-sided keys ([first study](https://github.com/Theerealityofthings/Tetra/tree/main/geminal))
 - A magnetic thumbstick half for gaming

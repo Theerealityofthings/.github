@@ -4,13 +4,15 @@
 
 **A work in progress.** This is where plans for startups I hope to build are kept. Nothing here is for sale, and none of the hardware has been built yet. What exists today is designs, code, measurements and test results.
 
-| [Tetra](https://github.com/Theerealityofthings/Tetra), a keyboard | [Troter](https://github.com/Theerealityofthings/Troter), a layout generator | [Simul](https://github.com/Theerealityofthings/simul), smart glasses |
-|---|---|---|
-| ![Design render of the Tetra keyboard](https://raw.githubusercontent.com/Theerealityofthings/.github/main/profile/images/tetra-design-top.png) | ![The keys Troter is arranging letters on](https://raw.githubusercontent.com/Theerealityofthings/.github/main/profile/images/key-plan.png) | ![Design render of the Simul frame](https://raw.githubusercontent.com/Theerealityofthings/.github/main/profile/images/simul-front-angle.png) |
-| A split keyboard with four-sided keys and magnetic switches | A program that works out where the letters should go, meant for any keyboard and any language | Glasses that would be a small Linux computer |
-| Circuit boards and case designed. Being redrawn for a new key plan | Works for one keyboard and English so far. Still searching for its first finished layout | First 3D design and parts list |
+| [Tetra](https://github.com/Theerealityofthings/Tetra), a keyboard | [Troter](https://github.com/Theerealityofthings/Troter), a layout generator |
+|---|---|
+| ![Design render of the Tetra keyboard](https://raw.githubusercontent.com/Theerealityofthings/.github/main/profile/images/tetra-design-top.png) | ![The keys Troter is arranging letters on](https://raw.githubusercontent.com/Theerealityofthings/.github/main/profile/images/key-plan.png) |
+| A split keyboard with four-sided keys and magnetic switches | A program that works out where the letters should go, meant for any keyboard and any language |
+| Circuit boards and case designed. Being redrawn for a new key plan | Works for one keyboard and English so far. Still searching for its first finished layout |
 
 The pictures are computer renders and drawings, not photos.
+
+Simul, a pair of smart glasses, is planned too.
 
 ## The idea
 
@@ -20,8 +22,6 @@ Making it so you can use technology in a health promoting way
 ```mermaid
 flowchart LR
   T["Troter<br/>layout generator"] -->|makes its layout| K["Tetra<br/>split keyboard"]
-  K -->|"one planned cable:<br/>typing, app windows, power"| S["Simul<br/>smart glasses"]
-  S -->|"look at something,<br/>click with a thumb key"| K
   M["The mount<br/>desk arms or thigh straps"] --- K
 ```
 
