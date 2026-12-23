@@ -19,12 +19,14 @@ flowchart LR
 [Troter](https://github.com/Theerealityofthings/Troter) is my program that generates letter layouts.
 
 - [ ] Finish the search for its first layout, for Tetra and in English
+- [ ] Get same finger twice much lower. It was still too high in the first version I put online
 - [ ] Check it on texts the search never used
 - [ ] Type on it for a few weeks before calling it final
 
 ## 2. Troter: share it
 
 - [x] Put the program on GitHub
+- [x] Put a first full write-up on GitHub
 - [ ] Finish the write-up and share it with the AKL (alternative keyboard layouts) community
 
 ## 3. Troter: layouts for any keyboard, in any language
@@ -62,10 +64,13 @@ flowchart LR
 - [ ] Round 1 (under $400): webcam hand test, cheap eye camera, a test board with the same chip
 - [ ] Hear back from a display maker about a two-eye test unit (asked on 22 December 2026)
 - [ ] Round 2: one display. Is text sharp and comfortable indoors and in shade?
+- [ ] Measure flicker, and dim by current instead of blinking
 - [ ] Two displays on a stiff bar, without double vision
 - [ ] Hinge and battery tips: 10,000 folds, 1,000 swaps
-- [ ] Decide where microphones and speakers go
-- [ ] Find a 4G modem that supports normal and emergency calls
+- [x] Decide where microphones and speakers go: bone speakers in the battery tips, a voice sensor in a nose pad, two microphones in the bridge
+- [ ] Test the bone speakers behind the ear and in front of it
+- [ ] Find a 5G modem that supports normal and emergency calls
+- [ ] Get an antenna specialist to design the 5G antenna and its shield, and measure how much reaches the head
 - [ ] Red-only light at night
 - [ ] Print a mock-up of the frame and wear it
 - [ ] First wearable pair
@@ -80,6 +85,7 @@ flowchart LR
 
 ## Saved for later
 
+- **Una**, a small robot that follows you, carries the internet for Simul and is the camera for video calls ([the idea](https://github.com/Theerealityofthings/simul/blob/main/spec.md#una-the-robot))
 - **Tetra Col**, a column-stagger version of Tetra
 - **Geminal**, a second keyboard with six- or eight-sided keys ([first study](https://github.com/Theerealityofthings/Tetra/tree/main/geminal))
 - A magnetic thumbstick half for gaming
