@@ -14,7 +14,8 @@ The pictures are computer renders and drawings, not photos.
 
 ## The idea
 
-Each project should be useful by itself, and together they are meant to become one system. This form factor for technology is what I think of as the most seamless integration, while maintaining the option to separate.Making it so you can use technology in a health promoting way
+Each project should be useful by itself, and together they are meant to become one system. This form factor for technology is what I think of as the most seamless integration, while maintaining the option to separate.
+Making it so you can use technology in a health promoting way
 
 ```mermaid
 flowchart LR
