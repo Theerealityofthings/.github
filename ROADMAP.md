@@ -33,12 +33,14 @@ flowchart LR
 
 - [ ] Column-stagger keyboards, ordinary keyboards and other sizes
 - [ ] Other languages
+- [x] A first page that generates layouts in the browser
 - [ ] An app that anyone can run, with settings for your own hands
 
 ## 4. Tetra: boards ready to order
 
 - [ ] Redraw the boards for 19 keys per half with the straight thumb row
 - [ ] Print the plan at full size and check it against a real hand
+- [ ] Test 15 mm between rows. One study found 15.5 mm worse than 16 mm on ordinary keyboards ([Pereira 2014](https://doi.org/10.1177/0018720813502524), abstract only)
 - [ ] Work out how much computing and battery fits in both halves without bulk
 - [ ] Measure sample switches before ordering plates
 - [ ] Redraw the case and keycaps, and get someone qualified to check them

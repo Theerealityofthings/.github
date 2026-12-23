@@ -12,7 +12,7 @@ What I did, in order. All of it happened in December 2026, mostly on paper and i
 | 20 Dec | Three thumb keys in a straight row, an extra pinky key on the home row | Compared 81 left and right combinations | |
 | 21 Dec | | Settled on half-key stagger for both rows | |
 | 22 Dec | Decided any extra computer and battery must fit inside the case. Plans for thigh straps | Movement costs measured from public typing data | Parts, 3D frame, gesture test, full spec. Bone speakers and microphones added |
-| 23 Dec | | A capital can move to a finger key, so its letter can sit beside Shift. Same finger twice and same key twice cost much more | 5G in the front corner with a shield, off until you click. Rules against flicker. The idea for Una, a robot that carries the internet |
+| 23 Dec | | A capital can move to a finger key, so its letter can sit beside Shift. Same finger twice and same key twice cost much more. First page that generates layouts in the browser | 5G in the front corner with a shield, off until you click. Rules against flicker. The idea for Una, a robot that carries the internet |
 
 ## Things I changed my mind about
 
